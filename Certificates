@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Certificates – Poorva Shipugade</title>
+</head>
+<body>
+  <h1>My Certificates</h1>
+  <ul>
+    <li>
+      <a href="certs/java_2025.pdf" target="_blank">Java Programming Certificate</a>
+    </li>
+    <li>
+      <a href="certs/aws_cloud_fundamentals.pdf" target="_blank">AWS Cloud Fundamentals</a>
+    </li>
+    <!-- Add more here -->
+  </ul>
+</body>
+</html>
